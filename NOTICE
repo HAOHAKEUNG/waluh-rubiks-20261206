@@ -1,0 +1,8 @@
+NOTICE — Six-view two-phase Rubik's Cube solver (rubiks-cube-solver-01-run-20261206)
+
+This entry is original code written for this competition (MIT, see LICENSE).
+It implements Herbert Kociemba's two-phase algorithm for the 3x3x3 cube; the
+algorithm itself is Kociemba's published method, and the face-turn tables are
+the standard published definitions of the cube's six quarter turns. No
+third-party solver code is included or copied: no cubejs, no min2phase, no
+Kociemba reference implementation.
